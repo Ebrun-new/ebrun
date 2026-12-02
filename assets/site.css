@@ -591,3 +591,16 @@ button.contact-mail{background:none;color:inherit;font-family:inherit;text-align
 .cases-home .button-row{margin-top:38px}
 @media(max-width:1050px){.about-row{grid-template-columns:1fr;gap:34px}.about-photo{position:static;aspect-ratio:4/3;max-width:520px}.about-photo img{transform:scale(1.15);object-position:50% 20%}.case-tiles{grid-template-columns:1fr}.case-tile{padding:28px 26px 24px}}
 @media(max-width:720px){.about-row{margin-bottom:36px}.about-photo{aspect-ratio:1/1;max-width:none}.case-tiles{gap:16px}.case-tile strong{font-size:52px}.case-tile .case-tile-text{margin-bottom:20px}}
+
+/* Фото в кейсах (02.12.2026) */
+.case-tile{padding:0;border-top:0}
+.case-tile-photo{display:block;aspect-ratio:3/2;overflow:hidden;border-bottom:3px solid var(--accent);background:var(--chocolate)}
+.case-tile-photo img{height:100%;object-fit:cover;transition:transform .5s}
+.case-tile:hover .case-tile-photo img{transform:scale(1.04)}
+.case-tile-body{display:flex;flex-direction:column;flex:1;padding:28px 30px 28px}
+.case-tile strong{font-size:clamp(40px,3.6vw,56px)}
+.project-photo{margin-top:26px;overflow:hidden;background:var(--chocolate)}
+.project-photo img{height:auto}
+.project-photo--logo{background:#fff}
+@media(max-width:1050px){.case-tile-body{padding:24px 26px 24px}}
+@media(max-width:720px){.case-tile strong{font-size:44px}.case-tile-body{padding:22px 22px 22px}.project-photo{margin-top:20px}}
