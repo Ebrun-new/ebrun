@@ -612,3 +612,6 @@ button.contact-mail{background:none;color:inherit;font-family:inherit;text-align
 .project-card-photo--logo img{object-fit:contain}
 a.project-card:hover .project-card-photo img{transform:scale(1.04)}
 @media(max-width:720px){.project-card-photo{margin:-30px -28px 20px}}
+.mini-projects .project-card-photo{aspect-ratio:3/2}
+.mini-projects .project-card-photo--logo img{object-fit:contain;padding:14px}
+.mini-projects .project-card{overflow:hidden}
