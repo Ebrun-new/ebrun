@@ -604,3 +604,11 @@ button.contact-mail{background:none;color:inherit;font-family:inherit;text-align
 .project-photo--logo{background:#fff}
 @media(max-width:1050px){.case-tile-body{padding:24px 26px 24px}}
 @media(max-width:720px){.case-tile strong{font-size:44px}.case-tile-body{padding:22px 22px 22px}.project-photo{margin-top:20px}}
+
+/* Фото в карточках «Кейсов» (02.12.2026) */
+.project-card-photo{display:block;margin:-30px -28px 24px;aspect-ratio:3/2;overflow:hidden;background:var(--chocolate);border-bottom:3px solid var(--accent)}
+.project-card-photo img{height:100%;object-fit:cover;transition:transform .5s}
+.project-card-photo--logo{background:#fff}
+.project-card-photo--logo img{object-fit:contain}
+a.project-card:hover .project-card-photo img{transform:scale(1.04)}
+@media(max-width:720px){.project-card-photo{margin:-30px -28px 20px}}
