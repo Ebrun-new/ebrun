@@ -615,3 +615,17 @@ a.project-card:hover .project-card-photo img{transform:scale(1.04)}
 .mini-projects .project-card-photo{aspect-ratio:3/2}
 .mini-projects .project-card-photo--logo img{object-fit:contain;padding:14px}
 .mini-projects .project-card{overflow:hidden}
+/* статья, короткая версия: карта схемы, зачёркнутый список, вывод */
+a.swipe-card{text-decoration:none;color:inherit;transition:background .2s}
+a.swipe-card h3{margin-bottom:auto;padding-bottom:22px}
+a.swipe-card p{margin-top:0}
+a.swipe-card::after{content:'→';font-size:20px;color:var(--accent);margin-top:14px}
+a.swipe-card:hover,a.swipe-card:focus-visible{background:#3a2a24}
+.swipe--map .swipe-card{min-height:190px}
+.dead-list{list-style:none;padding:0;margin:20px 0 26px;display:flex;flex-wrap:wrap;gap:10px 12px}
+.dead-list li{font:400 clamp(26px,3vw,34px)/1.1 Bebas,Impact,sans-serif;letter-spacing:.01em;color:var(--muted);text-decoration:line-through;text-decoration-color:var(--accent);text-decoration-thickness:3px;padding:6px 14px;border:1px solid rgba(197,108,93,.35)}
+.post-body .post-verdict{font:400 clamp(44px,7vw,68px)/1 Bebas,Impact,sans-serif;color:var(--accent);letter-spacing:.01em;margin:10px 0 18px}
+.article-todo strong{color:var(--accent)}
+.bignum-value{overflow-wrap:anywhere}
+.reading-mode a.swipe-card::after,.reading-mode .post-body .post-verdict,.reading-mode .article-todo strong{color:#111}
+.reading-mode .dead-list li{color:#111;border-color:#111}
