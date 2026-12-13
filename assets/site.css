@@ -708,3 +708,4 @@ span.lr-num{font-size:inherit}
 .lr-button{border-radius:6px}
 .longread-page a.lr-post{border-radius:0}
 .lr-body .lr-footnote{font-size:14px;line-height:1.45;color:var(--lr-soft);margin-top:-10px}
+.story p.story-footnote{font-size:13px;line-height:1.5;opacity:.75;margin-top:-6px}
