@@ -676,3 +676,15 @@ span.lr-num{font-size:24px;margin-right:6px}
 .reading-mode .longread-page{--lr-ink:#111;--lr-accent:#111;--lr-soft:#222;--lr-line:#777;--lr-paper:#fff;--lr-card:#fff}
 .reading-mode .lr-body{font-size:22px}
 @media (max-width:600px){.lr{padding-top:24px}.lr-body{font-size:18px}.lr-body h2{margin-top:40px}.lr-button{width:100%}}
+.lr-blog .lr-head h1{margin-bottom:28px}
+.lr-posts{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.longread-page a.lr-post{display:block;background:var(--lr-card);border:1px solid var(--lr-line);border-radius:12px;overflow:hidden;color:var(--lr-ink);text-decoration:none}
+.lr-post img{display:block;width:100%;height:auto}
+.lr-post-text{padding:20px 22px 24px}
+.lr-post .lr-meta{margin:0 0 8px}
+.lr-post h2{font:700 clamp(22px,3vw,27px)/1.3 Golos,Arial,sans-serif;margin:0 0 8px;color:var(--lr-ink)}
+.lr-post-text>p:not(.lr-meta){font-size:17px;line-height:1.5;color:var(--lr-soft);margin:0}
+.lr-post-more{display:inline-block;margin-top:16px;font-weight:700;color:var(--lr-accent)}
+.longread-page a.lr-post:hover{border-color:var(--lr-accent)}
+.longread-page a.lr-post:hover h2{color:var(--lr-accent)}
+.hide-images .lr-post img{display:none}
