@@ -688,3 +688,22 @@ span.lr-num{font-size:24px;margin-right:6px}
 .longread-page a.lr-post:hover{border-color:var(--lr-accent)}
 .longread-page a.lr-post:hover h2{color:var(--lr-accent)}
 .hide-images .lr-post img{display:none}
+/* блог: ближе к Telegraph (13.12.2026) — без карточек и цветных плашек, цитаты курсивом с полоской, заголовки жирным гротеском */
+.lr-head h1{font:700 clamp(30px,5vw,40px)/1.18 Golos,Arial,sans-serif;letter-spacing:0;text-transform:none;margin:0 0 10px}
+.lr-sub{font-size:clamp(18px,2.3vw,21px);margin-bottom:14px}
+.lr-meta{font-size:15px}
+.lr-figure img{border-radius:0}
+.lr-figure figcaption{font-size:15px}
+.lr-body li::marker{color:var(--lr-ink)}
+.lr-contents{background:none;border:0;border-radius:0;padding:0 0 0 1.3em!important}
+.lr-callout,.lr-note{margin:26px 0;padding:2px 0 2px 18px;border:0;border-left:3px solid var(--lr-ink);border-radius:0;background:none;font-style:italic}
+.lr-note p{font-size:inherit}
+.lr-note strong,.lr-callout strong{font-style:normal}
+.lr-num{font:700 22px/1.3 Golos,Arial,sans-serif;font-style:normal;color:var(--lr-ink)}
+span.lr-num{font-size:inherit}
+.lr-src{font-style:normal;font-size:15px}
+.lr-pull{margin:30px 0;padding:0 18px;text-align:center;font-style:italic;font-size:clamp(22px,3vw,25px);line-height:1.4;color:var(--lr-soft)}
+.lr-pull p{margin:0!important}
+.lr-hr{width:50%;margin:40px auto;border:0;border-top:1px solid var(--lr-line)}
+.lr-button{border-radius:6px}
+.longread-page a.lr-post{border-radius:0}
