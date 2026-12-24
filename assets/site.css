@@ -904,6 +904,10 @@ h1,h2,h3{overflow-wrap:break-word}
   .fl-mobile span{font-size:14px}.fl-mobile strong{font-size:15px}
 }
 
+.hero-photo figcaption{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:5px}
+.hero-photo .cap-name{font:400 28px/1 Bebas,Impact,sans-serif;letter-spacing:.05em;font-style:normal}
+.hero-photo .cap-role{font:500 14px/1.35 Golos,Arial,sans-serif;font-style:normal;letter-spacing:0;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+
 /* режим для слабовидящих: плоский и контрастный */
 .reading-mode .hero-photo,.reading-mode .about-photo{border-radius:0;box-shadow:none}
 .reading-mode .header,.reading-mode .stat,.reading-mode .dream-panel,.reading-mode .direction,.reading-mode .case-tile,.reading-mode .project-card,.reading-mode .format,.reading-mode .school-feature,.reading-mode .featured-case,.reading-mode .pain-list li,.reading-mode .footer,.reading-mode .contact-dialog,.reading-mode .cookie-banner,.reading-mode .hero-tags span,.reading-mode .button{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;background:#fff;border-color:#777}
