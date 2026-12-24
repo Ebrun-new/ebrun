@@ -709,3 +709,229 @@ span.lr-num{font-size:inherit}
 .longread-page a.lr-post{border-radius:0}
 .lr-body .lr-footnote{font-size:14px;line-height:1.45;color:var(--lr-soft);margin-top:-10px}
 .story p.story-footnote{font-size:13px;line-height:1.5;opacity:.75;margin-top:-6px}
+
+/* ===================================================================
+   Светлая тема «стекло» (24.12.2026): весь сайт в светлом воздушном стиле.
+   Подход: переопределены общие цвета (--espresso — фон, --cream — текст),
+   карточки — матовое стекло, шапка — плавающая стеклянная полоска,
+   заголовки — Golos вместо Bebas (Bebas остался только в названии сайта).
+   =================================================================== */
+:root{
+  --espresso:#f7f2ed;--chocolate:#efe5dc;--cream:#2c211c;--sand:#6b5a50;--accent:#b5564a;--muted:#7a685d;
+  --line:rgba(44,33,28,.13);
+  --glass:rgba(255,255,255,.62);--glass-b:rgba(255,255,255,.92);
+  --glass-s:0 10px 40px rgba(90,55,35,.10),inset 0 1px 0 rgba(255,255,255,.9);
+  --photo-s:0 24px 60px rgba(90,55,35,.22);
+  --radius:28px;
+}
+html{background:var(--espresso)}
+body{background:transparent}
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(760px 560px at 92% -4%,rgba(236,190,165,.62),transparent 70%),
+  radial-gradient(700px 560px at -6% 46%,rgba(246,214,196,.85),transparent 70%),
+  radial-gradient(760px 600px at 104% 90%,rgba(205,150,135,.30),transparent 70%)}
+.reading-mode{background:var(--espresso)}
+.reading-mode::before{display:none}
+.reading-mode{--glass:#fff;--glass-b:#777;--glass-s:none;--photo-s:none;--line:#777}
+
+h1,h2{font-family:Golos,Arial,sans-serif;font-weight:600;letter-spacing:-.022em;line-height:1.08;text-wrap:balance}
+
+/* пересчёт размеров заголовков под Golos */
+.about h2,.thinking h2,.case-section-title h2{font-size:calc(clamp(48px,4.6vw,72px)*0.8)}
+.feature-copy h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(45px,4.5vw,68px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.case-result strong{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(47px*0.72);line-height:1.12;letter-spacing:-.015em}
+.contact h2{font-size:calc(90px*0.8)}
+.case-facts strong{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(30px,3.5vw,52px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.story h2{font-size:calc(clamp(39px,4.2vw,60px)*0.8)}
+.story-end h2{font-size:calc(75px*0.8)}
+@media(max-width:720px){.about h2,.thinking h2,.case-section-title h2{font-size:calc(48px*0.8)}}
+@media(max-width:720px){.contact h2{font-size:calc(75px*0.8)}}
+@media(max-width:720px){.story h2{font-size:calc(43px*0.8)}}
+@media(max-width:720px){.story-end h2{font-size:calc(65px*0.8)}}
+.catalog-intro h1{font-size:calc(clamp(62px,7.5vw,116px)*0.8)}
+.catalog-card h2{font-size:calc(34px*0.8)}
+.catalog-empty h2{font-size:calc(50px*0.8)}
+.imported-case-heading h1{font-size:calc(clamp(44px,4.5vw,68px)*0.8)}
+.imported-story h2{font-size:calc(40px*0.8)}
+.other-cases>h2{font-size:calc(60px*0.8)}
+.other-case-links h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(34px*0.72);line-height:1.12;letter-spacing:-.015em}
+@media(max-width:1050px){.imported-case-heading h1{font-size:calc(50px*0.8)}}
+@media(max-width:720px){.catalog-intro h1{font-size:calc(65px*0.8)}}
+@media(max-width:720px){.catalog-card h2{font-size:calc(37px*0.8)}}
+@media(max-width:720px){.imported-case-heading h1{font-size:calc(48px*0.8)}}
+@media(max-width:720px){.imported-story h2{font-size:calc(36px*0.8)}}
+@media(max-width:720px){.other-cases>h2{font-size:calc(50px*0.8)}}
+.block-title{font-size:calc(clamp(44px,4.4vw,70px)*0.8)}
+.stat strong{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(46px,4.2vw,66px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.school-feature-copy h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(42px,4vw,64px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.school-feature-facts strong{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(40px,3.6vw,56px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.project-card h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(32px*0.72);line-height:1.12;letter-spacing:-.015em}
+.page-intro h1{font-size:calc(clamp(56px,6vw,100px)*0.8)}
+.longform h2{font-size:calc(clamp(38px,3.4vw,52px)*0.8)}
+.facts-list strong{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(38px,3.2vw,52px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.project h2{font-size:calc(clamp(40px,3.6vw,58px)*0.8)}
+@media(max-width:720px){.page-intro h1{font-size:calc(52px*0.8)}}
+.contact-dialog h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(40px*0.72);line-height:1.12;letter-spacing:-.015em}
+.block-title--small{font-size:calc(clamp(34px,3vw,46px)*0.8)}
+.closing h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(44px,4vw,64px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.format-price{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(34px,3vw,46px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.legal .legal-appendix{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(34px,3.4vw,48px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.blog-card h2{font-size:calc(clamp(34px,3.4vw,52px)*0.8)}
+.direction h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(28px,2.6vw,36px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.case-tile strong{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(clamp(50px,4.8vw,76px)*0.72);line-height:1.12;letter-spacing:-.015em}
+.case-tile h3{font-family:Golos,Arial,sans-serif;font-weight:600;font-size:calc(26px*0.72);line-height:1.12;letter-spacing:-.015em}
+
+
+/* --- шапка --- */
+.header{position:sticky;top:12px;z-index:40;margin:16px var(--pad) 0;min-height:0;padding:10px 12px 10px 28px;gap:26px;border:1px solid var(--glass-b);border-radius:999px;background:var(--glass);box-shadow:var(--glass-s);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4)}
+.wordmark{font-size:21px;letter-spacing:.05em}
+.wordmark span{display:inline;font-size:inherit;letter-spacing:inherit;color:var(--accent)}
+.header nav{gap:26px;color:var(--sand)}
+.header nav a[aria-current=page]{color:var(--cream);font-weight:600}
+.access-toggle{border-left:1px solid var(--line);padding-left:20px}
+.access-panel{border-radius:24px;background:var(--glass-b);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border:1px solid var(--line);box-shadow:var(--photo-s)}
+.access-panel button{border-radius:14px;background:rgba(44,33,28,.06)}
+.access-panel button[aria-pressed=true]{background:var(--cream);color:var(--espresso)}
+@media(max-width:720px){
+  .header{margin:10px 12px 0;padding:10px 14px;border-radius:28px;gap:14px;min-height:0;position:sticky;top:8px}
+  .wordmark{font-size:18px}
+  .header nav{padding:12px 0 6px}
+  .access-toggle{padding-left:0}
+}
+
+/* --- кнопки и ссылки --- */
+.button{border-radius:999px;border:1px solid rgba(44,33,28,.2);background:var(--glass);padding:15px 24px;gap:22px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.button:hover{background:var(--cream);color:var(--espresso);border-color:var(--cream)}
+.button--accent{border-color:var(--accent);background:var(--accent);color:#fff;box-shadow:0 8px 24px -8px var(--accent)}
+.button--accent:hover{background:var(--cream);border-color:var(--cream);color:var(--espresso)}
+.cases .all-cases-link .button:hover,.on-light .button:hover,.cookie-banner .cookie-decline:hover{background:var(--cream);color:var(--espresso)}
+.skip{border-radius:12px}
+
+/* --- светлые «стеклянные» блоки вместо цветных полос --- */
+.about,.business,.services,.cases-home,.cases,.school,.contact-cta{background:transparent;color:var(--cream)}
+.contact-cta{border-top:1px solid var(--line)}
+.footer{background:rgba(255,255,255,.55);border-top:1px solid var(--glass-b);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+
+/* общая карточка-стекло */
+.stat,.dream-panel,.direction,.case-tile,.project-card,.format,.school-feature,.featured-case,.article-summary,.result-note,
+.catalog-card,.blog-card,.honest-card,.check,.fl-card{
+  background:var(--glass);border:1px solid var(--glass-b);border-radius:var(--radius);box-shadow:var(--glass-s);
+  -webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);color:var(--cream)}
+.school-feature-facts,.school-feature-copy{background:transparent}
+.school-feature,.featured-case,.case-tile,.project-card{overflow:hidden}
+.pain-list li{background:var(--glass);border:1px solid var(--glass-b);border-radius:18px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:none}
+.pain-list li:before{background:var(--accent);height:2px}
+
+/* --- главная: первый экран --- */
+.hero-intro{grid-template-columns:1.12fr .88fr;gap:56px;align-items:center;min-height:0;padding:48px var(--pad) 40px}
+.hero-intro .hero-copy{padding:0}
+.hero-intro .hero-name{color:var(--accent);font-size:15px;letter-spacing:.01em}
+.hero-intro h1{font-size:clamp(34px,3.7vw,54px);line-height:1.07;letter-spacing:-.026em;margin:14px 0 22px}
+.hero-intro .hero-role{font-size:19px;color:var(--sand);max-width:30em;margin:0 0 24px}
+.hero-text{max-width:34em}
+.hero-text p{color:var(--sand)}
+.hero-text .hero-lead{color:var(--cream);font-size:19px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px}
+.hero-intro .hero-tags{margin:22px 0 0}
+.hero-tags span{font-size:13px;font-weight:500;letter-spacing:0;padding:8px 14px;border-radius:999px;color:var(--cream);background:var(--glass);border:1px solid var(--glass-b);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hero-intro .button-row{margin-top:28px;gap:26px}
+.hero-photo{margin:0!important;align-self:center;border-radius:36px;aspect-ratio:4/5;box-shadow:var(--photo-s);border:1px solid var(--glass-b)}
+.hero-photo:after{background:linear-gradient(180deg,transparent 62%,rgba(44,33,28,.32))}
+.hero-photo figcaption{left:18px;right:18px;bottom:18px;padding:14px 18px;border-radius:22px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);color:#fff;justify-content:flex-start}
+.hero-photo figcaption span:first-child{font:600 16px/1.2 Golos,Arial,sans-serif;letter-spacing:0}
+@media(max-width:1050px){.hero-intro{gap:34px}}
+@media(max-width:860px){.hero-intro{grid-template-columns:1fr;gap:30px;padding-top:28px}.hero-photo{aspect-ratio:1/1;max-height:none;height:auto}.hero-intro .hero-tags{display:flex}}
+
+/* --- цифры, боль, мечта, направления, кейсы --- */
+.stats{gap:16px}
+.stat{margin:0;padding:26px 24px;border-right:1px solid var(--glass-b)}
+.stat:before{display:none}
+.stat strong{font:600 clamp(26px,2.8vw,40px)/1.1 Golos,Arial,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-bottom:8px;color:var(--cream)}
+.stat span{color:var(--sand)}
+.dream-panel{padding:38px;border-top:1px solid var(--glass-b)}
+.dream-lead{color:var(--accent);font-weight:600}
+.direction{border-top:1px solid var(--glass-b);padding:34px 32px 30px}
+.direction .direction-question{border-left-color:rgba(181,86,74,.35)}
+.direction h3{font-weight:600}
+.case-tile{border-top:1px solid var(--glass-b);transition:transform .25s,box-shadow .25s}
+.case-tile:hover{background:var(--glass-b);transform:translateY(-4px);box-shadow:0 18px 50px rgba(90,55,35,.16)}
+.case-tile-photo,.project-card-photo{border-bottom:0}
+.case-tile-photo{background:#e9ddd2}
+.case-tile strong{color:var(--cream)}
+.case-tile h3{color:var(--sand);border-top-color:var(--line)}
+.about-photo{border-radius:32px;background:#e9ddd2;box-shadow:var(--photo-s)}
+.project-photo{border-radius:22px}
+.project-card-photo{background:#e9ddd2}
+.statement--light,.prose .statement--accent{border-left-color:var(--accent)}
+.about-statement,.school .prose p.large,.school .prose p.about-statement{color:var(--cream)}
+.school .prose p,.on-light .block-lead,.facts-list span,.on-light .crosslink p{color:var(--sand)}
+
+/* таблицы, поля, окна */
+.education-content td:first-child,.doc-search input,.catalog-filters select{background:rgba(255,255,255,.7)}
+.doc-search input,.catalog-filters select{border-radius:14px}
+.contact-dialog,.cookie-banner{background:rgba(255,255,255,.88);color:var(--cream);border:1px solid var(--glass-b);border-radius:28px;box-shadow:var(--photo-s);-webkit-backdrop-filter:blur(26px) saturate(1.4);backdrop-filter:blur(26px) saturate(1.4)}
+.contact-dialog::backdrop{background:rgba(44,33,28,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.contact-option{border-radius:16px}
+.contact-option:hover,.contact-option:focus-visible{background:var(--cream);color:var(--espresso)}
+.contact-dialog h3 span{color:var(--accent)}
+.cookie-banner .button{border-radius:999px}
+
+/* схема автоворонки */
+.funnel{border:1px solid var(--glass-b);border-radius:var(--radius);background:var(--glass);box-shadow:var(--glass-s);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.fl-step rect{fill:rgba(255,255,255,.85);stroke:rgba(44,33,28,.22);rx:12px}
+.fl-box{background:rgba(255,255,255,.85);border:1px solid rgba(44,33,28,.22);border-radius:14px}
+.fl-box--accent{background:var(--accent);border-color:var(--accent)}
+.funnel-map.is-anim .fl-step--accent:not(.is-reached) rect{fill:rgba(255,255,255,.85);stroke:rgba(44,33,28,.22)}
+.funnel-map.is-anim .fl-step--accent:not(.is-reached) .fl-t{fill:var(--cream)}
+.funnel-map.is-anim .fl-box--accent:not(.is-reached){background:rgba(255,255,255,.85);border-color:rgba(44,33,28,.22)}
+.funnel-map.is-anim .fl-box--accent:not(.is-reached) strong{color:var(--cream)}
+.fl-step.is-active rect{fill:#fff;stroke:var(--accent)}
+.fl-box.is-active{background:#fff;border-color:var(--accent)}
+.fl-step--accent.is-reached.is-active rect{fill:var(--accent);stroke:#e59a86}
+.fl-box--accent.is-reached.is-active{background:var(--accent);border-color:#e59a86}
+.fl-dot-m{background:var(--accent)}
+.fl-dot-core{fill:var(--accent)}
+
+/* форматы сотрудничества */
+.formats{display:grid;gap:14px;border-top:0;margin-top:36px}
+.format{border-bottom:0;padding:0;overflow:hidden}
+.format h3{font-weight:600}
+.format-head{padding:26px 30px}
+.format-details{padding:0 30px 28px;max-width:820px}
+.case-tile strong{font-size:clamp(26px,2.4vw,34px);line-height:1.15}
+.cookie-banner{left:var(--pad);right:auto;bottom:16px;max-width:560px;border-width:1px;padding:24px 26px}
+.cookie-banner .cookie-decline{border-color:rgba(44,33,28,.3);color:var(--cream)}
+.cookie-banner .cookie-decline:hover{background:var(--cream);color:var(--espresso)}
+@media(max-width:720px){
+  .format-head{padding:22px}.format-details{padding:0 22px 24px}
+  .cookie-banner{left:12px;right:12px;bottom:12px;max-width:none;padding:20px 20px 22px}
+}
+
+.project-card-photo--logo,.project-photo--logo{background:#fff}
+
+/* каталог учеников и блог */
+.catalog-card{border-bottom:1px solid var(--glass-b);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.catalog-card:hover{transform:translateY(-4px);box-shadow:0 18px 50px rgba(90,55,35,.16)}
+.catalog-copy{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.catalog-card h2{font-size:clamp(19px,1.6vw,22px);line-height:1.3;margin-top:10px;letter-spacing:-.01em}
+.catalog-read{margin-top:auto;padding-top:16px}
+.catalog-grid{gap:24px}
+.longread-page{background:transparent;--lr-paper:transparent}
+.lr-post{border-radius:var(--radius)}
+
+h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:720px){
+  .page-intro h1,.docs-hero h1,.legal-hero h1,.catalog-intro h1,.case-hero h1{font-size:clamp(28px,8.6vw,40px)}
+  .hero-intro h1{font-size:clamp(30px,8.4vw,38px)}
+  .block-title{font-size:clamp(26px,7.4vw,34px)}
+}
+
+@media(max-width:720px){.stat{padding:20px 16px}.stat strong{font-size:22px}}
+
+/* режим для слабовидящих: плоский и контрастный */
+.reading-mode .hero-photo,.reading-mode .about-photo{border-radius:0;box-shadow:none}
+.reading-mode .header,.reading-mode .stat,.reading-mode .dream-panel,.reading-mode .direction,.reading-mode .case-tile,.reading-mode .project-card,.reading-mode .format,.reading-mode .school-feature,.reading-mode .featured-case,.reading-mode .pain-list li,.reading-mode .footer,.reading-mode .contact-dialog,.reading-mode .cookie-banner,.reading-mode .hero-tags span,.reading-mode .button{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;background:#fff;border-color:#777}
+.reading-mode h1,.reading-mode h2,.reading-mode h3{font-family:Golos,Arial,sans-serif;font-weight:700;letter-spacing:0}
+@media(prefers-reduced-transparency:reduce){
+  .header,.stat,.dream-panel,.direction,.case-tile,.project-card,.format,.school-feature,.featured-case,.pain-list li,.footer,.hero-tags span,.button,.contact-dialog,.cookie-banner{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
+}
