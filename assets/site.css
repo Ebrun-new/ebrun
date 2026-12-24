@@ -908,6 +908,14 @@ h1,h2,h3{overflow-wrap:break-word}
 .hero-photo .cap-name{font:400 28px/1 Bebas,Impact,sans-serif;letter-spacing:.05em;font-style:normal}
 .hero-photo .cap-role{font:500 14px/1.35 Golos,Arial,sans-serif;font-style:normal;letter-spacing:0;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 
+/* градиент на телефоне: пятна по размеру экрана, а не как на компьютере */
+@media(max-width:720px){
+  body::before{background-size:100% 1500px;background-image:
+    radial-gradient(360px 340px at 100% 380px,rgba(236,176,150,.55),transparent 70%),
+    radial-gradient(340px 340px at 0 880px,rgba(246,205,184,.85),transparent 70%),
+    radial-gradient(380px 230px at 100% 1250px,rgba(214,150,132,.40),transparent 70%)}
+}
+
 /* режим для слабовидящих: плоский и контрастный */
 .reading-mode .hero-photo,.reading-mode .about-photo{border-radius:0;box-shadow:none}
 .reading-mode .header,.reading-mode .stat,.reading-mode .dream-panel,.reading-mode .direction,.reading-mode .case-tile,.reading-mode .project-card,.reading-mode .format,.reading-mode .school-feature,.reading-mode .featured-case,.reading-mode .pain-list li,.reading-mode .footer,.reading-mode .contact-dialog,.reading-mode .cookie-banner,.reading-mode .hero-tags span,.reading-mode .button{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;background:#fff;border-color:#777}
