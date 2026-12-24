@@ -717,7 +717,7 @@ span.lr-num{font-size:inherit}
    заголовки остались Bebas (по решению Евгении), основной текст Golos.
    =================================================================== */
 :root{
-  --espresso:#f7f2ed;--chocolate:#efe5dc;--cream:#2c211c;--sand:#6b5a50;--accent:#b5564a;--muted:#7a685d;
+  --espresso:#f7f2ed;--chocolate:#efe5dc;--cream:#2c211c;--sand:#5f4d43;--accent:#a4443a;--muted:#6a584d;
   --line:rgba(44,33,28,.13);
   --glass:rgba(255,255,255,.62);--glass-b:rgba(255,255,255,.92);
   --glass-s:0 10px 40px rgba(90,55,35,.10),inset 0 1px 0 rgba(255,255,255,.9);
@@ -885,6 +885,24 @@ h1,h2,h3{overflow-wrap:break-word}
 @media(min-width:561px) and (max-width:860px){.hero-photo{aspect-ratio:4/3;max-height:480px}.hero-photo img{object-position:50% 8%}}
 
 .hero-intro h1{text-wrap:balance}
+
+/* --- читаемость и ритм (24.12.2026, по замечаниям Евгении) --- */
+.section{padding-top:64px;padding-bottom:64px}
+.stats-section{padding-top:40px;padding-bottom:40px}
+.block-title{margin-bottom:26px}
+.split{margin-bottom:36px}
+.split,.about-row .split{row-gap:28px}
+.direction-question,.dream-lead,.case-tile-meta,.stat span,.format-time{font-size:15px}
+.hero-tags span{font-size:14px}
+@media(max-width:1050px){.section{padding-top:48px;padding-bottom:48px}}
+@media(max-width:720px){
+  .section{padding-top:40px;padding-bottom:40px}
+  .block-title{margin-bottom:20px}
+  .split{margin-bottom:24px}
+  .prose p{font-size:16px}
+  .stat span,.case-tile-meta,.direction-question,.dream-lead{font-size:15px}
+  .fl-mobile span{font-size:14px}.fl-mobile strong{font-size:15px}
+}
 
 /* режим для слабовидящих: плоский и контрастный */
 .reading-mode .hero-photo,.reading-mode .about-photo{border-radius:0;box-shadow:none}
