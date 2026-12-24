@@ -726,10 +726,12 @@ span.lr-num{font-size:inherit}
 }
 html{background:var(--espresso)}
 body{background:transparent}
-body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:
-  radial-gradient(760px 560px at 92% -4%,rgba(236,190,165,.62),transparent 70%),
-  radial-gradient(700px 560px at -6% 46%,rgba(246,214,196,.85),transparent 70%),
-  radial-gradient(760px 600px at 104% 90%,rgba(205,150,135,.30),transparent 70%)}
+body{position:relative}
+body::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-repeat:repeat-y;background-size:100% 2400px;background-image:
+  radial-gradient(900px 500px at 100% 440px,rgba(236,176,150,.80),transparent 72%),
+  radial-gradient(760px 520px at 0 1120px,rgba(246,205,184,.95),transparent 72%),
+  radial-gradient(860px 500px at 100% 1780px,rgba(214,150,132,.50),transparent 72%),
+  radial-gradient(640px 190px at 0 2210px,rgba(240,196,176,.70),transparent 72%)}
 .reading-mode{background:var(--espresso)}
 .reading-mode::before{display:none}
 .reading-mode{--glass:#fff;--glass-b:#777;--glass-s:none;--photo-s:none;--line:#777}
