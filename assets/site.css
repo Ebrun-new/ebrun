@@ -880,6 +880,12 @@ h1,h2,h3{overflow-wrap:break-word}
 .about-photo img{transform:none;object-position:50% 30%}
 @media(max-width:1050px){.about-photo img{transform:none;object-position:50% 28%}}
 
+.header nav a{white-space:nowrap}
+@media(max-width:1100px){.header nav{gap:16px}.header{gap:16px}}
+@media(min-width:561px) and (max-width:860px){.hero-photo{aspect-ratio:4/3;max-height:480px}.hero-photo img{object-position:50% 8%}}
+
+.hero-intro h1{text-wrap:balance}
+
 /* режим для слабовидящих: плоский и контрастный */
 .reading-mode .hero-photo,.reading-mode .about-photo{border-radius:0;box-shadow:none}
 .reading-mode .header,.reading-mode .stat,.reading-mode .dream-panel,.reading-mode .direction,.reading-mode .case-tile,.reading-mode .project-card,.reading-mode .format,.reading-mode .school-feature,.reading-mode .featured-case,.reading-mode .pain-list li,.reading-mode .footer,.reading-mode .contact-dialog,.reading-mode .cookie-banner,.reading-mode .hero-tags span,.reading-mode .button{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;background:#fff;border-color:#777}
