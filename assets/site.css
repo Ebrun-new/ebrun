@@ -922,3 +922,6 @@ h1,h2,h3{overflow-wrap:break-word}
 @media(prefers-reduced-transparency:reduce){
   .header,.stat,.dream-panel,.direction,.case-tile,.project-card,.format,.school-feature,.featured-case,.pain-list li,.footer,.hero-tags span,.button,.contact-dialog,.cookie-banner{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
 }
+/* Фото на главной. Евгения по центру кадра, рука не обрезается (25.12.2026) */
+.hero-photo img{object-position:0% 20%}
+@media(max-width:860px){.hero-photo img{transform:scale(1.12);transform-origin:0% 10%;object-position:0% 10%}}
